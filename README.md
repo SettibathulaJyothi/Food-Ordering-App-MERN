@@ -1,4 +1,4 @@
-<img width="480" height="480" alt="HungryPizzaGIFbyfoodpanda" src="https://github.com/user-attachments/assets/0f2dbf4d-edf3-4691-bd27-554a9304d312" />
+<img width="200" height="200" alt="HungryPizzaGIFbyfoodpanda" src="https://github.com/user-attachments/assets/0f2dbf4d-edf3-4691-bd27-554a9304d312" />
 
 
 ## Food-Ordering-App-MERN
